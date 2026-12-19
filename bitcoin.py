@@ -6,7 +6,7 @@ from google.cloud import bigquery
 
 from aula07 import fim_utc
 
-TABELA_DESTINO = "exercicio-7.2-MEU-NOME"
+TABELA_DESTINO = "exercicio-7.2-HUGO-GALVAO-RIBEIRO-ARRAES"
 
 
 @dag(dag_id=TABELA_DESTINO, schedule=None, catchup=False)
